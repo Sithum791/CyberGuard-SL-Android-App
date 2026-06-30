@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "700218151515",
+    "firebase_url": "https://cyberguardlk-ca106-default-rtdb.firebaseio.com",
+    "project_id": "cyberguardlk-ca106",
+    "storage_bucket": "cyberguardlk-ca106.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:700218151515:android:3eea791f0c8827692da57e",
+        "android_client_info": {
+          "package_name": "com.example.cyberguardlk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPh0HG3YbandadKq8Ap9imbvKYVH-6hg4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
